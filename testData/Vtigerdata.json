@@ -1,0 +1,8 @@
+{"url":"http://localhost:8888/index.php?action=Login&module=Users",
+"un":"admin",
+"pwd":"admin",
+"firstname":"hare",
+"lastname":"last",
+"company":"ddddd",
+"value":"Cold"
+}
